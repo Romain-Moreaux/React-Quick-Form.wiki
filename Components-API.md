@@ -19,10 +19,10 @@ children | Node | Child components of the form. | yes
 required | Array | Names of fields that should be filled. | no
 allRequired | Bool | Indicate that all fields are required. | no
 forcedValidation | Bool | Skip all validation check (eg: to debug purpose) | no
-customValidationTexts | Objet | texts to display during the field validation check | no
+customValidationTexts | Objet | Properties containing texts to display during the field validation check | no
 
 ### customValidationTexts
-property | Default text
+Property | Default text
 ---|---|
   formInvalid | Form contains errors. Check all fields.
   requiredField | This field is required.
@@ -34,5 +34,13 @@ property | Default text
   dateInvalid | This is not a valid date format.
   postCodeInvalid | This is not a valid postal code.
   jsonInvalid | Enter a valid JSON.
-  fieldValid | This field is valid'
+  fieldValid | This field is valid.
   fieldConfirmInvalid | This field should match with `:field:`
+# Email
+
+Prop | Type | Description | required
+---|---|---|---|
+name | String | Name of the field | yes
+label | String | Label text to display | no
+placeholder | String | Field indication text | no
+help | String | A text to help the user. | no
