@@ -15,5 +15,24 @@ Initiates a form context and stores the whole form state. You must wrap all fiel
 Prop | Type | Description | Required
 ---|---|---|---|
 fields | Array | Names of all form's fields. | yes
-required | Array | Names of fields that should be filled | no
-allRequired | Bool | Indicate that all fields are required | no
+children | Node | Child components of the form. | yes
+required | Array | Names of fields that should be filled. | no
+allRequired | Bool | Indicate that all fields are required. | no
+forcedValidation | Bool | Skip all validation check (eg: to debug purpose) | no
+customValidationTexts | Objet | texts to display during the field validation check | no
+
+### customValidationTexts
+property | Default text
+---|---|
+  formInvalid | Form contains errors. Check all fields.
+  requiredField | This field is required.
+  minChars | This field should have at least `:length:` characters.
+  passwordInvalid | Password isn't strong enough.
+  emailInvalid | This is not a valid email address.
+  urlInvalid |  This is not a valid URL.
+  phoneInvalid | This is not a valid phone number.
+  dateInvalid | This is not a valid date format.
+  postCodeInvalid | This is not a valid postal code.
+  jsonInvalid | Enter a valid JSON.
+  fieldValid | This field is valid'
+  fieldConfirmInvalid | This field should match with `:field:`
