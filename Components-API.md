@@ -58,7 +58,7 @@ name | String | Name of the field. | yes
 label | String | Label text to display. | no
 placeholder | String | Field indication text. | no
 help | String | A text to help the user. | no
-toggler | Bool | Possibility to show\hide field text. | no
+toggler | Bool | Add a UI button to show\hide the text. | no
 min | number | minimum number of characters. | no
 model | String | Available options `password` (normal field), `passwordCreate` (calculates the strength of the password and returns its ranking in real time). | no
 
@@ -92,5 +92,5 @@ name | String | Name of the field. | yes
 label | String | Label text to display. | no
 placeholder | String | Field indication text. | no
 help | String | A text to help the user. | no
-toggler | Bool | Possibility to show\hide field text. | no
+toggler | Bool | Add a UI button to show\hide the text. | no
 field | String | The name of the field to confirm.
