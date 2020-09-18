@@ -86,6 +86,7 @@ min | String | Minimum date selectable, current date by default. Format as `yyyy
 max | String | Maximum date selectable. Format as `yyyy-MM-dd`. | no
 
 # Confirmator
+This component compares its value with another field to find out if they are identical.
 
 Prop | Type | Description | required
 ---|---|---|---|
@@ -95,3 +96,18 @@ placeholder | String | Field indication text. | no
 help | String | A text to help the user. | no
 toggler | Bool | Add a UI button to show\hide the text. | no
 field | String | The name of the field to confirm.
+
+# FormGroup
+This component allow the user to duplicate a group of fields.
+Each group is a new form which returns his own state to the main form.
+
+Prop | Type | Description | required
+---|---|---|---|
+isFormGroup | Bool | Make the component works properly | yes
+fields | Array | Names of all form's fields. | yes
+children | Node | Child components of the form. | yes
+required | Array | Names of fields that should be filled. | no
+allRequired | Bool | Indicate that all fields are required. | no
+name | String | Name of the field. | yes
+label | String | Label text to display. | no
+moreLabel | String | Text for the add button. | no
