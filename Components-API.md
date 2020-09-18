@@ -38,6 +38,7 @@ Property | Default text
   jsonInvalid | Enter a valid JSON.
   fieldValid | This field is valid.
   fieldConfirmInvalid | This field should match with `:field:`
+
 # Email
 This component calls a function to check the email format in real time.
 
