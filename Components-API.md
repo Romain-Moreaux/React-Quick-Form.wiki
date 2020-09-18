@@ -39,6 +39,7 @@ Property | Default text
   fieldValid | This field is valid.
   fieldConfirmInvalid | This field should match with `:field:`
 # Email
+This component calls a function to check the email format in real time.
 
 Prop | Type | Description | required
 ---|---|---|---|
@@ -48,6 +49,8 @@ placeholder | String | Field indication text | no
 help | String | A text to help the user. | no
 
 # Password
+This component has a button to toggle the text visibility.  
+In addition it can call a function to calculate the strength of the password and return its ranking to the UI
 Prop | Type | Description | required
 ---|---|---|---|
 name | String | Name of the field | yes
