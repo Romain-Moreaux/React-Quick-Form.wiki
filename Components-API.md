@@ -1,13 +1,10 @@
 * Form
-* Input
-* password
 * Email
-* Confirmator
-* DatePicker
+* password
 * Select
+* DatePicker
+* Confirmator
 * FormGroup
-* FormAction
-* FormButton
 
 ## Form
 Initiates a form context and stores the whole form state. You must wrap all fields into a Form to let them work.
