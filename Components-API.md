@@ -56,5 +56,4 @@ placeholder | String | Field indication text | no
 help | String | A text to help the user. | no
 toggler | Bool | Possibility to show\hide field text | no
 min | number | minimum number of characters | no
-model | String | Available options `password`, `passwordCreate` 
- | | | `passwordCreate` calculates the strength of the password and returns its ranking in real time.
+model | String | Available options `password` (normal field), `passwordCreate` (calculates the strength of the password and returns its ranking in real time). | no
