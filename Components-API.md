@@ -1,4 +1,3 @@
-# Components API
 * Form
 * Input
 * password
@@ -11,8 +10,10 @@
 * FormButton
 
 ## Form
-Initiates a form context and stores the whole form state. You must wrap all Inputs into a Form to let them work.
+Initiates a form context and stores the whole form state. You must wrap all fields into a Form to let them work.
 
-Prop | Type | Description
----|---|---|
-fields | Array | Names of all fields prescribed for a form.
+Prop | Type | Description | Required
+---|---|---|---|
+fields | Array | Names of all form's fields. | yes
+required | Array | Names of fields that should be filled | no
+allRequired | Bool | Indicate that all fields are required | no
